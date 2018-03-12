@@ -19,3 +19,4 @@
 <img src="https://github.com/pku-runner/pku-runner.github.io/raw/android/snapshots/5.jpg" width="240">
 <img src="https://github.com/pku-runner/pku-runner.github.io/raw/android/snapshots/6.jpg" width="240">
 <img src="https://github.com/pku-runner/pku-runner.github.io/raw/android/snapshots/7.jpg" width="240">
+<img src="https://github.com/pku-runner/pku-runner.github.io/raw/android/snapshots/8.jpg" width="240">
